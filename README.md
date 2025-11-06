@@ -1,4 +1,4 @@
-# Deploy CRDB Cluster In EKS Terraform
+# Deploy a CockroachDB cluster in Amazon EKS by using Terraform
 
 [CockroachDB](https://www.cockroachlabs.com/docs/stable/) is a distributed SQL database that aims to make it simple to build, deploy, and operate globally-scaled applications. It is designed to be highly available, survive data center outages, and maintain consistent performance across a geographically distributed database cluster.
 
