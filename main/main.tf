@@ -7,7 +7,7 @@ module "crdb" {
   cpu_limit              = "500m"
   cpu_requests           = "250m"
   memory_limit           = "1Gi"
-  remory_request         = "512Mi"
+  memory_request         = "512Mi"
   crdb_version           = "v22.1.11"
   max_sql_memory         = "18%"
   max-disk-temp-storage  = "32GiB"
